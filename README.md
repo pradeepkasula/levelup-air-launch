@@ -112,3 +112,4 @@ Cost for 4,000 emails is a projection from the test emails, at pretend per-token
 - What the small model got wrong: With thinking off, the small model (Qwen3-1.7B) made arithmetic mistakes on non-round fares (like $389.99 × 1.2) and multi-ticket totals (3 seats at $142.75 or $1,275 + $1,149.95).
 - Whether my pick changes with a looser time limit: With a 30-second limit per reply, thinking mode becomes viable if it stays under the $100 budget. This shows that model selection depends heavily on latency and cost constraints, not just raw accuracy.
 
+"# levelup-air-launch" 
